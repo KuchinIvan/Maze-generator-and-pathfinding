@@ -76,7 +76,7 @@ public class AStarPathFinder implements PathFinder {
             }
         }
 
-        List<Position> path = reconstructPath(parentMap, start, finish, visited.contains(finish));
+        List<Position> path = ReconstructPath.reconstructPath(parentMap, start, finish, visited.contains(finish));
         long executionTimeMs = (System.nanoTime() - startTime) / 1_000_000;
 
         return new PathResult("A*", path, steps, executionTimeMs, visited.size());
@@ -87,22 +87,4 @@ public class AStarPathFinder implements PathFinder {
         return Math.abs(a.x() - b.x()) + Math.abs(a.y() - b.y());
     }
 
-    private List<Position> reconstructPath(Map<Position, Position> parentMap, Position start, Position finish, boolean found) {
-        List<Position> path = new ArrayList<>();
-        if (!found) {
-            return path;
-        }
-
-        Position current = finish;
-        while (current != null) {
-            path.add(current);
-            if (current.equals(start)) {
-                break;
-            }
-            current = parentMap.get(current);
-        }
-
-        Collections.reverse(path);
-        return path;
-    }
 }
