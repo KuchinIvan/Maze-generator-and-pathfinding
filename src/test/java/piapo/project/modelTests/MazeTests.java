@@ -1,4 +1,4 @@
-package piapo.project;
+package piapo.project.modelTests;
 
 import org.junit.jupiter.api.*;
 import piapo.project.model.AlgorithmStep;
