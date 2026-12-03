@@ -1,0 +1,10 @@
+services:
+  maze-app:
+    build: .
+    image: maze-generator-app
+    container_name: maze-app
+    environment:
+      - DISPLAY=${DISPLAY}
+    volumes:
+      - /tmp/.X11-unix:/tmp/.X11-unix:rw
+    network_mode: host
