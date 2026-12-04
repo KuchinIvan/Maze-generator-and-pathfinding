@@ -105,5 +105,5 @@ OOOOOOOOOOOOOOOOOOOOOO
 
 **Команда проекта**
 
-- Кучин Иван 
-- Джем Ольга 
+- Кучин Иван - back-dev
+- Джем Ольга - back-dev, ux/ui design
