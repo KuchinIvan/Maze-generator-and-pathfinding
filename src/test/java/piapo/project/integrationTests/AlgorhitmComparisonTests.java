@@ -17,7 +17,7 @@ import piapo.project.solver.BfsPathFinder;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-@DisplayName("Интеграционные тесты: сравнение алгоритмов и изоляция состояния (ТС-3, ТС-4)")
+@DisplayName("Интеграционные тесты: сравнение алгоритмов и изоляция состояния")
 class AlgorhitmComparisonTests {
 
     private static DfsMazeGenerator dfsGenerator;
@@ -52,10 +52,10 @@ class AlgorhitmComparisonTests {
     }
 
     @Test
-    @DisplayName("Сравнение метрик и шагов визуализации BFS и A* на лабиринте 41x41")
+    @DisplayName("Сравнение метрик и шагов визуализации BFS и A* на лабиринте 256x256")
     void shouldProduceConsistentMetricsForComparisonOnLargeMaze() {
 
-        maze = kruskalGenerator.generateMaze(41, 41);
+        maze = kruskalGenerator.generateMaze(256, 256);
 
         PathResult bfs = bfsSolver.findPath(maze);
         PathResult aStar = aStarSolver.findPath(maze);
