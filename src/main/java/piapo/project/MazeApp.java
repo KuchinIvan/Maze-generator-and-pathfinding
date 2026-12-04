@@ -10,8 +10,6 @@ public class MazeApp extends Application {
     @Override
     public void start(Stage stage) {
         WelcomeScreen welcomeView = new WelcomeScreen(() -> {
-            // Сюда потом подставишь переход на основной экран стенда:
-            // stage.getScene().setRoot(new MazeView(...));
             System.out.println("Переход на основной экран");
         });
 

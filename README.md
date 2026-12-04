@@ -27,18 +27,27 @@
    ```bash
    xhost +local:docker
    ```
-   Если команда не найдена, установите пакет
-    ```bash
-    sudo apt install x11-xserver-utils
-    ```
+   Если команда не найдена, обновите список пакетов
+   ```bash
+   sudo apt update && sudo apt install -y x11-xserver-utils
+   ```
+   и установите пакет
+   ```bash
+   sudo apt install x11-xserver-utils
+   ```
 3. Соберите образ и запустите приложение
     ```bash
     docker compose up -d --build
    ```
-   Ечсли хотите увидеть результаты прохождения модульных тестов используйте следующую команду:
+   Если хотите увидеть результаты прохождения модульных тестов используйте следующую команду:
+    ```bash
+    docker compose exec maze-app mvn test
+   ```
+   Если хотите увидеть подробные логи сборки приложения используйте следующую команду:
     ```bash
     docker compose build --progress=plain && docker compose up -d
    ```
+
 ---
 ### Пример работы в консольном режиме (генерация 11×11 через DFS и поиск пути через A\*)
 
