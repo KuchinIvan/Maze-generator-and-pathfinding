@@ -21,6 +21,7 @@ public class PathResult {
         return path != null && !path.isEmpty();
     }
 
+    //длина итог маршрута
     public int getPathLength() {
         return isFound() ? path.size() : 0;
     }
