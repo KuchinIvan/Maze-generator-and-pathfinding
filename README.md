@@ -48,7 +48,7 @@
     docker compose build --progress=plain && docker compose up -d
    ```
 
-**Команда проекта**
+# Команда проекта
 
 - Кучин Иван - back-dev
 - Джем Ольга - back-dev, ux/ui design
